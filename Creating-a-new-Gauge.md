@@ -1,5 +1,3 @@
-# Creating a new Gauge
-
 The API will free our path in the creation of a custom gauge. Let's start to see how to create a new gauge.
 Note that we will commonly refer to the gauges as "panels", as that's how they're named in code by create.
 
