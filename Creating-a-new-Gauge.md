@@ -54,4 +54,4 @@ Due to that, we only need to register a new item
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(YourMod.MOD_ID);
     public static final DeferredItem<PanelBlockItem> YOUR_GAUGE = ITEMS.register("your_gauge", () -> new PanelBlockItem(RegisterPanels.YOUR_PANEL::get, new Item.Properties()));
 ```
-Done that, you're pretty much done registering the new gauge. Let's get into the behaviour class and understand it's functionalities
+Done that, you're pretty much done registering the new gauge. Let's get into the [behaviour class and understand it's functionalities](https://github.com/LIUKRAST/CreateExtraGauges/wiki/The-AbstractPanel-Behaviour-and-his-childs)
