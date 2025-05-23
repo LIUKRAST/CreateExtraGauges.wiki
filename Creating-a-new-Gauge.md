@@ -47,4 +47,11 @@ You can register a custom panel in the same way you would register any other obj
     public static final DeferredRegister<PanelType<?>> PANELS = DeferredRegister.create(GaugeRegistry.PANEL_REGISTRY, YourMod.MOD_ID);
     public static final DeferredHolder<PanelType<?>, PanelType<MyPanelBehaviour>> YOUR_PANEL = PANELS.register("my_panel", () -> new PanelType<>(MyPanelBehaviour::new, MyPanelBehaviour.class));
 ```
-Will be finished soon
+## Step 3. Registering the Panel Item
+The mod doesn't add any new blocks. Instead, it only adds new gauge information to already existing factory gauges so that they can behave differently.
+Due to that, we only need to register a new item
+```java
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(YourMod.MOD_ID);
+    public static final DeferredItem<PanelBlockItem> YOUR_GAUGE = ITEMS.register("your_gauge", () -> new PanelBlockItem(RegisterPanels.YOUR_PANEL::get, new Item.Properties()));
+```
+Done that, you're pretty much done registering the new gauge. Let's get into the behaviour class and understand it's functionalities
