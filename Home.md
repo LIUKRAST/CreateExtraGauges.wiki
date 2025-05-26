@@ -12,7 +12,7 @@ then proceed to add the mod in your dependencies
 
 ```gradle
 dependencies {
-  implementation("net.liukrast:extra_gauges-neoforge-${minecraft_version}:${extra_gauges_version}")
+  implementation("net.liukrast:extra_gauges-${minecraft_version}:${extra_gauges_version}")
 }
 ```
 
